@@ -1,0 +1,59 @@
+{
+    "name": "mu7ic/laravel-smartcaptcha",
+    "description": "Yandex SmartCaptcha for Laravel: a validation rule, a Blade widget component and Russian and English messages.",
+    "keywords": ["laravel", "captcha", "smartcaptcha", "yandex", "yandex-cloud", "spam", "validation", "капча", "яндекс"],
+    "homepage": "https://devfolio.su",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Mu7ic",
+            "homepage": "https://devfolio.su",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/Mu7ic/laravel-smartcaptcha/issues",
+        "source": "https://github.com/Mu7ic/laravel-smartcaptcha"
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/http": "^12.0 || ^13.0",
+        "illuminate/support": "^12.0 || ^13.0",
+        "illuminate/translation": "^12.0 || ^13.0",
+        "illuminate/validation": "^12.0 || ^13.0",
+        "illuminate/view": "^12.0 || ^13.0"
+    },
+    "require-dev": {
+        "larastan/larastan": "^3.0",
+        "laravel/pint": "^1.18",
+        "orchestra/testbench": "^10.0 || ^11.0",
+        "phpunit/phpunit": "^11.0 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Mu7ic\\SmartCaptcha\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Mu7ic\\SmartCaptcha\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Mu7ic\\SmartCaptcha\\SmartCaptchaServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse",
+        "format": "pint"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
